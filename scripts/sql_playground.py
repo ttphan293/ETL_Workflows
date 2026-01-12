@@ -20,10 +20,10 @@ Tables: film
 
 import pandas as pd
 
-file.head(10)
+film.head(10)
 # Find the film title with the minimum duration (length).
 # If there are ties, idxmin will return the first one — which satisfies "return either one of them".
 # The final expression must be a Pandas DataFrame object, so we return a single-row DataFrame.
 result = film.loc[[film['length'].idxmin()], ['title']]
 
-result
+return result
